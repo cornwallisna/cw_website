@@ -90,8 +90,15 @@ We gladly welcome any volunteers to help or for more info contact:
 **Suzie 239-747-5652**    [suzie239villa@gmail.com](suzievilla@gmail.com)
 
 * **UPCOMING MEETINGS:**
-  
-* All General Association meetings are planned to be at the **Birchwood Realty Building** located at **4040 Del Prado Blvd. Starting at 7:00pm.**
+
+Next CNA General Meeting will be at **Fins Seafood & Dive Bar**
+
+We are trying something new!  Our next **Cornwallis Neighborhood Association general meeting** will take place at **Fins Seafood & Dive Bar October 20th.  It will start at 7:00pm.**  The goal is to alleviate some of the stress associated with rushing home from work and preparing supper.  Fins has a great selection of seafood, either main dishes or appetizers.  We will have a very short meeting and then enjoy socializing and the atmosphere.  **Please come and have fun! This will be a Dutch event.**  
+
+Fins Seafood & Dive Bar
+3422 Del Prado Blvd. S 
+Cape Coral, FL 33904 
+239-984-5449 
 
 * Come along to the meetings and support our association. We welcome and encourage your participation and input
 
