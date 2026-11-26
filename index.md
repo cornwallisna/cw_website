@@ -69,8 +69,16 @@ Contact us at [cornwallisna@gmail.com](mailto:cornwallisna@gmail.com) for detail
 Events of note:
 
 * **UPCOMING EVENTS:**
-  
 
+**CNA Holiday Decorations Set-Up**
+
+Reminder and request for volunteers and some extra items (can you loan cna outdoor extension cords (3 needed) and 2 sandbags)
+
+With the holidays fast approaching, it will soon be time to put up our Holiday Decorations on Median 1 (the Cornwallis Entrance Monument area and median1) with our Christmas trees and lights, etc.
+
+Accordingly, we will be putting up our CNA Median 1 decorations on **Saturday, November 28 from 10:30 - 12:00.**
+
+Volunteers are needed to help put up the decorations. Please consider volunteering!  Please respond back to this email if you plan to help. The more the merrier and quicker it goes.    
 
 * **UPCOMING MEETINGS:**
 
